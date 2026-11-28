@@ -9,7 +9,7 @@
   if (!data || !title || !content) return;
 
   var TITLE_DELAY = 45;
-  var TITLE_PAUSE = 2000;
+  var TITLE_PAUSE = 1500;
   var CONTENT_FADE = 1000;
 
   var cursor = document.createElement("span");
