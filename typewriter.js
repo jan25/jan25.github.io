@@ -10,8 +10,7 @@
 
   var TITLE_DELAY = 45;
   var TITLE_PAUSE = 2000;
-  var CONTENT_DURATION = 3000;
-  var FRAME = 16;
+  var CONTENT_FADE = 1000;
 
   var cursor = document.createElement("span");
   cursor.className = "cursor";
@@ -40,37 +39,31 @@
     })();
   }
 
-  function typeContent() {
+  function placeCursor() {
+    var nodes = textNodes(content);
+    for (var i = nodes.length - 1; i >= 0; i--) {
+      if (nodes[i].nodeValue.trim()) {
+        nodes[i].parentNode.insertBefore(cursor, nodes[i].nextSibling);
+        return;
+      }
+    }
+    content.appendChild(cursor);
+  }
+
+  function showContent() {
     var fragment = document.createElement("template");
     fragment.innerHTML = data.html;
     content.appendChild(fragment.content);
-
-    var nodes = textNodes(content);
-    var originals = nodes.map(function (node) { return node.nodeValue; });
-    var total = originals.reduce(function (sum, text) { return sum + text.length; }, 0);
-    var perFrame = Math.max(1, Math.ceil(total / (CONTENT_DURATION / FRAME)));
-
-    nodes.forEach(function (node) { node.nodeValue = ""; });
-
-    return (async function () {
-      for (var i = 0; i < nodes.length; i++) {
-        var node = nodes[i];
-        node.parentNode.insertBefore(cursor, node.nextSibling);
-        var text = originals[i];
-        for (var end = perFrame; end <= text.length; end += perFrame) {
-          node.nodeValue = text.slice(0, end);
-          await wait(FRAME);
-        }
-        node.nodeValue = text;
-      }
-    })();
+    placeCursor();
+    content.classList.add("visible");
   }
 
   async function run() {
     await typeTitle();
     await wait(TITLE_PAUSE);
     title.removeChild(cursor);
-    await typeContent();
+    showContent();
+    await wait(CONTENT_FADE);
     if (footer) footer.classList.add("visible");
   }
 
