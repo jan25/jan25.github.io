@@ -122,7 +122,7 @@ var Blocks = []Block{
 
 			`Besides work, I follow Formula 1, football and listen to a ton of podcasts. I also enjoy travelling to new places. I'm an active runner and a 2-time marathoner. I host runs at <a href="https://www.meetup.com/run-hyderabad/" target="_blank">my meetup group</a>.`,
 
-			`I live in <span class="past">London</span>, <span class="past">Amsterdam</span>, <span class="past">London</span>, Bay Area.`,
+			`I live in <span class="past">London</span>, <span class="past">Amsterdam</span>, <span class="past">London</span>, SF Bay Area.`,
 
 			`Kia Ora! I found Kia Ora in this <a href="https://www.youtube.com/watch?v=zVDu0tJHTnY" target="_blank">video</a>.`,
 		},
