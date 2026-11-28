@@ -118,9 +118,9 @@ var Blocks = []Block{
 		Paragraphs: []string{
 			`👋 Hi there! I'm Abhilash. I'm most interested in developer tooling, CI/CD and observability — especially tools that make developers' lives easier and take the friction out of shipping software. Do checkout my <a href="/projects.html">Projects</a> section and my <a href="https://github.com/jan25">Github</a>.`,
 
-			`I work at <span class="past">Booking.com</span>, <span class="past">Works Applications</span>, Meta. Currently I work on the Release Engineering team responsible for continuous releases of fb.com. I enjoy solving both product and infrastructure problems at scale, and contribute to Open-source projects in spare time, mainly to Observability communities. I care about continuous learning and growth.`,
+			`I work at <span class="past">Booking.com</span>, <span class="past">Works Applications</span>, Meta. Currently focused on continuous releases of fb.com with the Release Engineering team. I enjoy solving product and infrastructure problems at scale, contribute to open source software in spare time, mainly in Observability, and care about continuous learning and growth.`,
 
-			`Besides work, I follow Formula 1, football and listen to a ton of podcasts. I also enjoy travelling to new places. I'm an active runner and a 2-time marathoner. I host runs at <a href="https://www.meetup.com/run-hyderabad/" target="_blank">my meetup group</a>.`,
+			`Besides work, I follow Formula 1, football and listen to a ton of podcasts. I also enjoy travelling to new places. I'm an active runner and a 2-time marathoner. I host runs (see <a href="https://www.meetup.com/run-hyderabad/" target="_blank">my meetup group</a>).`,
 
 			`I live in <span class="past">London</span>, <span class="past">Amsterdam</span>, <span class="past">London</span>, SF Bay Area.`,
 
