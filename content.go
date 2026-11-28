@@ -13,6 +13,11 @@ var Blocks = []Block{
 		},
 		Projects: []Project{
 			{
+				Title: "meatproxy",
+				Desc:  "CLI to work on parallel coding sessions on the same repo, each in its own git worktree, with keyword search over past sessions. Written in Go.",
+				Link:  "https://github.com/jan25/meatproxy",
+			},
+			{
 				Title: "draw43",
 				Desc:  "2D line drawing animation using Fourier series, to draw a rose using math functions.",
 				Link:  "https://github.com/jan25/draw43",
@@ -96,11 +101,6 @@ var Blocks = []Block{
 				Title: "Saint valentin",
 				Desc: "GPT-2 based valentines day letter generator.",
 				Link: "https://github.com/jan25/saint-valentin",
-			},
-			{
-				Title: "meatproxy",
-				Desc:  "CLI to work on parallel coding sessions on the same repo, each in its own git worktree, with keyword search over past sessions. Written in Go.",
-				Link:  "https://github.com/jan25/meatproxy",
 			},
 			{
 				Title: "Portfolio",
