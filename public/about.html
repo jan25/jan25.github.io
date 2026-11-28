@@ -125,9 +125,27 @@
       color: #555;
       text-decoration: line-through;
       }
+      footer {
+      opacity: 0;
+      transition: opacity 600ms ease;
+      }
+      footer.visible {
+      opacity: 1;
+      }
+      .cursor {
+      display: inline-block;
+      width: 1ch;
+      height: 1em;
+      background: currentColor;
+      vertical-align: -0.15em;
+      animation: blink 1s steps(1) infinite;
+      }
+      @keyframes blink {
+      50% { opacity: 0; }
+      }
     </style>
   </head>
-  <body>
+  <body data-page="about">
     <header>
       <div class="nav">
         <span class="name">
@@ -141,23 +159,9 @@
       </div>
     </header>
     <main>
-      <h1>About</h1>
+      <h1 id="page-title"></h1>
       <hr>
-      <div>
-        <p>👋 Hi there! I'm Abhilash. I'm most interested in developer tooling, CI/CD and observability — especially tools that make developers' lives easier and take the friction out of shipping software. Do checkout my <a href="/projects.html">Projects</a> section and my <a href="https://github.com/jan25">Github</a>.</p>
-        <p>I work at <span class="past">Booking.com</span>, <span class="past">Works Applications</span>, Facebook. Currently focused on continuous releases of fb.com with the Release Engineering team. I enjoy solving product and infrastructure problems at scale, contribute to open source software in spare time and care about continuous learning and growth.</p>
-        <p>
-          I'm an active runner and a 2-time marathoner (see 
-          <a href="https://www.meetup.com/run-hyderabad/" target="_blank">my meetup group</a>
-          ). I also follow Formula 1 and football, listen to a ton of podcasts and enjoy travelling to new places.
-        </p>
-        <p>I live in <span class="past">Singapore</span>, <span class="past">Amsterdam</span>, <span class="past">London</span>, SF Bay Area.</p>
-        <p>
-          Kia Ora! I found Kia Ora in this 
-          <a href="https://www.youtube.com/watch?v=zVDu0tJHTnY" target="_blank">video</a>
-          .
-        </p>
-      </div>
+      <div id="content"></div>
     </main>
     <footer>
       <a href="https://github.com/jan25" target="_blank">Github</a>
@@ -166,5 +170,7 @@
       &nbsp; 
       <a href="https://twitter.com/abhilashgnan" target="_blank">Twitter</a>
     </footer>
+    <script src="./content.js"></script>
+    <script src="./typewriter.js"></script>
   </body>
 </html>

@@ -125,9 +125,27 @@
     color: #555;
     text-decoration: line-through;
   }
+  footer {
+    opacity: 0;
+    transition: opacity 600ms ease;
+  }
+  footer.visible {
+    opacity: 1;
+  }
+  .cursor {
+    display: inline-block;
+    width: 1ch;
+    height: 1em;
+    background: currentColor;
+    vertical-align: -0.15em;
+    animation: blink 1s steps(1) infinite;
+  }
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
   </style>
 </head>
-<body>
+<body data-page="{{ .Page }}">
     <header>
         <div class="nav">
             <span class="name"><p></p><a href="./" target="_self">{{ .User }}</a></span>
@@ -136,11 +154,13 @@
     </header>
 
     <main>
-        <h1>{{ .Heading }}</h1>
+        <h1 id="page-title"></h1>
         <hr>
-        {{ .Content }}
+        <div id="content"></div>
     </main>
 
     {{ .Footer }}
+    <script src="./content.js"></script>
+    <script src="./typewriter.js"></script>
 </body>
 </html>

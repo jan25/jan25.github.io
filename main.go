@@ -1,6 +1,7 @@
 package main
 
 import (
+	"encoding/json"
 	"fmt"
 	"log"
 	"os"
@@ -12,11 +13,16 @@ import (
 // Data is Top level wrapper type to specifiy data variables
 // which are injected in templates
 type Data struct {
-	User    string
-	Heading string
-	Links   string
-	Content string
-	Footer  string
+	User   string
+	Page   string
+	Links  string
+	Footer string
+}
+
+// pageData is rendered by the browser so page content is not present in the static HTML.
+type pageData struct {
+	Title string `json:"title"`
+	HTML  string `json:"html"`
 }
 
 // PageLink is link at top of page
@@ -107,28 +113,42 @@ func main() {
 
 	links := generateLinksTmpl(Blocks)
 	footer := generateFooterTmpl(FooterLinks)
+	pages := make(map[string]pageData, len(Blocks))
 
 	for _, b := range Blocks {
-		fname := fmt.Sprintf("public/%s.html", b.getMeta().Name)
-		heading := b.getMeta().Heading
-		content := b.getContent()
+		meta := b.getMeta()
+		fname := fmt.Sprintf("public/%s.html", meta.Name)
 
 		html := compileTemplate(mainTmpl, Data{
-			User:    UserName,
-			Heading: heading,
-			Links:   links,
-			Content: content,
-			Footer:  footer,
+			User:   UserName,
+			Page:   meta.Name,
+			Links:  links,
+			Footer: footer,
 		})
-		f, err := os.OpenFile(fname, os.O_WRONLY|os.O_CREATE, os.ModePerm)
-		if err != nil {
-			log.Fatal(err)
-		}
-
 		gohtml.Condense = true // enable inline tags
-		formatted := gohtml.Format(html)
-		f.Write([]byte(formatted))
-		f.Close()
+		writeFile(fname, []byte(gohtml.Format(html)))
+
+		pages[meta.Name] = pageData{
+			Title: meta.Heading,
+			HTML:  b.getContent(),
+		}
+	}
+
+	js, err := json.Marshal(pages)
+	if err != nil {
+		log.Fatal(err)
+	}
+	writeFile("public/content.js", []byte("window.PORTFOLIO="+string(js)+";\n"))
+}
+
+func writeFile(name string, data []byte) {
+	f, err := os.Create(name)
+	if err != nil {
+		log.Fatal(err)
+	}
+	defer f.Close()
+	if _, err := f.Write(data); err != nil {
+		log.Fatal(err)
 	}
 }
 

@@ -125,9 +125,27 @@
       color: #555;
       text-decoration: line-through;
       }
+      footer {
+      opacity: 0;
+      transition: opacity 600ms ease;
+      }
+      footer.visible {
+      opacity: 1;
+      }
+      .cursor {
+      display: inline-block;
+      width: 1ch;
+      height: 1em;
+      background: currentColor;
+      vertical-align: -0.15em;
+      animation: blink 1s steps(1) infinite;
+      }
+      @keyframes blink {
+      50% { opacity: 0; }
+      }
     </style>
   </head>
-  <body>
+  <body data-page="projects">
     <header>
       <div class="nav">
         <span class="name">
@@ -141,162 +159,9 @@
       </div>
     </header>
     <main>
-      <h1>Projects</h1>
+      <h1 id="page-title"></h1>
       <hr>
-      <div class="projects" style="margin-top: 16px;">
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/meatproxy" target="_blank">meatproxy</a>
-            </h1>
-            <p class="timestamp">CLI to work on parallel coding sessions on the same repo, each in its own git worktree, with keyword search over past sessions. Written in Go.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/draw43" target="_blank">draw43</a>
-            </h1>
-            <p class="timestamp">2D line drawing animation using Fourier series, to draw a rose using math functions.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/vscode-timer" target="_blank">vscode-timer</a>
-            </h1>
-            <p class="timestamp">VS code timer extension to take regular breaks from coding sessions.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/snap" target="_blank">Snap</a>
-            </h1>
-            <p class="timestamp">Snapshot file testing tool written in bash.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/termracer" target="_blank">Termracer</a>
-            </h1>
-            <p class="timestamp">Terminal based touch typing tutor written in Go. Works completely offline.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/move-my-files" target="_blank">Move my files</a>
-            </h1>
-            <p class="timestamp">Easy to use CLI tool to organize files on your computer written in Python.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/changeloggen" target="_blank">Changelog gen</a>
-            </h1>
-            <p class="timestamp">CLI tool implemented in Elixir to automate generation of CHANGELOG file for Github repositories.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/memory-test" target="_blank">Memory test</a>
-            </h1>
-            <p class="timestamp">Test your short term memory skills using this simple game written using ReactJS, inspired by a BBC Earth video.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/skripts" target="_blank">Skripts</a>
-            </h1>
-            <p class="timestamp">Execute node.js scripts inside a web browser and share using unique links. Implemented using Node and Vuejs.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/hotrod-python" target="_blank">HotRod</a>
-            </h1>
-            <p class="timestamp">Jaeger's HotRod app rewritten in Python. Orignal demo app was written in Go.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/sudoku" target="_blank">Sudoku</a>
-            </h1>
-            <p class="timestamp">React app with fairly difficult puzzles that are pregenerated using a Python script.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/f1-lights" target="_blank">F1 Lights</a>
-            </h1>
-            <p class="timestamp">Test your reaction times with Formula1 lights implemented using Vuejs.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/track-iss" target="_blank">Track ISS</a>
-            </h1>
-            <p class="timestamp">Web app for real time position tracking of International space station written in React</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/geo-graphql" target="_blank">Geo GraphQL API</a>
-            </h1>
-            <p class="timestamp">Powerful recursive Geo taxonomy API. Imagine querying cities of a country and cities in neighboring countries and so on.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/shuffle" target="_blank">Shuffle</a>
-            </h1>
-            <p class="timestamp">Shuffling algorithm written in Typescript, inspired by a Spotify blog post on shuffling playlist songs without needing for true randomness.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/gameoflife" target="_blank">Game of life</a>
-            </h1>
-            <p class="timestamp">React app showing Gosper's gilder gun, one of infinitely continuing patterns in Game of Life. R.I.P Conway.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/sandbox-2020/tree/master/valen10" target="_blank">Valen10</a>
-            </h1>
-            <p class="timestamp">Breakout game with emojis and silly gifs implemented on a Feb the 14th. Written in vanilla JS with offline support.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/saint-valentin" target="_blank">Saint valentin</a>
-            </h1>
-            <p class="timestamp">GPT-2 based valentines day letter generator.</p>
-          </header>
-        </article>
-        <article>
-          <header class="heading">
-            <h1 class="page-title">
-              <a href="https://github.com/jan25/jan25.github.io" target="_blank">Portfolio</a>
-            </h1>
-            <p class="timestamp">Minimal portfolio website using static HTML and Go templates. This website you're looking is the live demo :)</p>
-          </header>
-        </article>
-      </div>
+      <div id="content"></div>
     </main>
     <footer>
       <a href="https://github.com/jan25" target="_blank">Github</a>
@@ -305,5 +170,7 @@
       &nbsp; 
       <a href="https://twitter.com/abhilashgnan" target="_blank">Twitter</a>
     </footer>
+    <script src="./content.js"></script>
+    <script src="./typewriter.js"></script>
   </body>
 </html>
