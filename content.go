@@ -98,6 +98,11 @@ var Blocks = []Block{
 				Link: "https://github.com/jan25/saint-valentin",
 			},
 			{
+				Title: "meatproxy",
+				Desc:  "CLI to work on parallel coding sessions on the same repo, each in its own git worktree, with keyword search over past sessions. Written in Go.",
+				Link:  "https://github.com/jan25/meatproxy",
+			},
+			{
 				Title: "Portfolio",
 				Desc:  "Minimal portfolio website using static HTML and Go templates. This website you're looking is the live demo :)",
 				Link:  "https://github.com/jan25/jan25.github.io",
