@@ -14,7 +14,7 @@ var Blocks = []Block{
 		Projects: []Project{
 			{
 				Title: "meatproxy",
-				Desc:  "CLI to work on parallel coding sessions on the same repo, each in its own git worktree, with keyword search over past sessions. Written in Go.",
+				Desc:  "CLI to work on parallel coding sessions on the same repo, each in its own git worktree, with keyword search over past sessions.",
 				Link:  "https://github.com/jan25/meatproxy",
 			},
 			{
@@ -29,52 +29,52 @@ var Blocks = []Block{
 			},
 			{
 				Title: "Snap",
-				Desc:  "Snapshot file testing tool written in Bash.",
+				Desc:  "Snapshot file testing tool.",
 				Link:  "https://github.com/jan25/snap",
 			},
 			{
 				Title: "Termracer",
-				Desc:  "Terminal-based touch typing tutor written in Go. Works completely offline.",
+				Desc:  "Terminal-based touch typing tutor. Works completely offline.",
 				Link:  "https://github.com/jan25/termracer",
 			},
 			{
 				Title: "Move my files",
-				Desc:  "Easy-to-use CLI tool to organize files on your computer written in Python.",
+				Desc:  "Easy-to-use CLI tool to organize files on your computer.",
 				Link:  "https://github.com/jan25/move-my-files",
 			},
 			{
 				Title: "Changelog gen",
-				Desc:  "CLI tool implemented in Elixir to automate generation of CHANGELOG file for GitHub repositories.",
+				Desc:  "CLI tool to automate generation of CHANGELOG files for GitHub repositories.",
 				Link:  "https://github.com/jan25/changeloggen",
 			},
 			{
 				Title: "Memory test",
-				Desc:  "Test your short-term memory skills with this simple ReactJS game, inspired by a BBC Earth video.",
+				Desc:  "Test your short-term memory skills with this simple game, inspired by a BBC Earth video.",
 				Link:  "https://github.com/jan25/memory-test",
 			},
 			{
 				Title: "Skripts",
-				Desc:  "Execute Node.js scripts in a web browser and share them via unique links. Implemented with Node and Vue.js.",
+				Desc:  "Execute scripts in a web browser and share them via unique links.",
 				Link:  "https://github.com/jan25/skripts",
 			},
 			{
 				Title: "HotRod",
-				Desc:  "Jaeger's HotRod app rewritten in Python. Original demo app was written in Go.",
+				Desc:  "Jaeger's HotRod demo app, rewritten from the original.",
 				Link:  "https://github.com/jan25/hotrod-python",
 			},
 			{
 				Title: "Sudoku",
-				Desc:  "React app with fairly difficult puzzles that are pre-generated using a Python script.",
+				Desc:  "App with fairly difficult pre-generated puzzles.",
 				Link:  "https://github.com/jan25/sudoku",
 			},
 			{
 				Title: "F1 Lights",
-				Desc:  "Test your reaction times with Formula 1 lights, implemented with Vue.js.",
+				Desc:  "Test your reaction times with Formula 1 lights.",
 				Link:  "https://github.com/jan25/f1-lights",
 			},
 			{
 				Title: "Track ISS",
-				Desc:  "Web app for real-time tracking of the International Space Station, written in React.",
+				Desc:  "Web app for real-time tracking of the International Space Station.",
 				Link:  "https://github.com/jan25/track-iss",
 			},
 			{
@@ -84,27 +84,27 @@ var Blocks = []Block{
 			},
 			{
 				Title: "Shuffle",
-				Desc:  "Shuffling algorithm written in TypeScript, inspired by a Spotify blog post on shuffling playlist songs without true randomness.",
+				Desc:  "Shuffling algorithm inspired by a Spotify blog post on shuffling playlist songs without true randomness.",
 				Link:  "https://github.com/jan25/shuffle",
 			},
 			{
 				Title: "Game of life",
-				Desc:  "React app showing Gosper's glider gun, one of the infinitely continuing patterns in Game of Life. R.I.P. Conway.",
+				Desc:  "App showing Gosper's glider gun, one of the infinitely continuing patterns in Game of Life. R.I.P. Conway.",
 				Link:  "https://github.com/jan25/gameoflife",
 			},
 			{
 				Title: "Valen10",
-				Desc:  "Breakout game with emojis and silly GIFs, implemented on Feb 14th. Written in vanilla JS with offline support.",
+				Desc:  "Breakout game with emojis and silly GIFs, made on Feb 14th, with offline support.",
 				Link:  "https://github.com/jan25/sandbox-2020/tree/master/valen10",
 			},
 			{
 				Title: "Saint valentin",
-				Desc:  "GPT-2-based Valentine's Day letter generator.",
+				Desc:  "Valentine's Day letter generator.",
 				Link:  "https://github.com/jan25/saint-valentin",
 			},
 			{
 				Title: "Portfolio",
-				Desc:  "Minimal portfolio website using static HTML and Go templates. This website you're looking at is the live demo :)",
+				Desc:  "Minimal portfolio website. This website you're looking at is the live demo :)",
 				Link:  "https://github.com/jan25/jan25.github.io",
 			},
 		},
