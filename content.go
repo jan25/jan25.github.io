@@ -120,7 +120,7 @@ var Blocks = []Block{
 
 			`I work at <del>Booking.com</del>, <del>Works Applications</del>, Meta. Currently I work on the Release Engineering team responsible for continuous releases of fb.com. I enjoy solving both product and infrastructure problems at scale, and contribute to Open-source projects in spare time, mainly to Observability communities. I care about continuous learning and growth.`,
 
-			`Besides work, I follow Formula 1, football and listen to a ton of podcasts. I also enjoy travelling to new places and running (<a href="https://www.meetup.com/run-hyderabad/" target="_blank">meetup</a>) — a two-time marathoner.`,
+			`Besides work, I follow Formula 1, football and listen to a ton of podcasts. I also enjoy travelling to new places. I run a running meetup or group wherever I live — currently <a href="https://www.meetup.com/run-hyderabad/" target="_blank">Run Hyderabad</a> — and I'm a two-time marathoner.`,
 
 			`Kia Ora! I found Kia Ora in this <a href="https://www.youtube.com/watch?v=zVDu0tJHTnY" target="_blank">video</a>.`,
 		},
