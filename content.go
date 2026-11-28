@@ -116,7 +116,7 @@ var Blocks = []Block{
 			Heading: "About",
 		},
 		Paragraphs: []string{
-			`👋 Hi there! I'm Abhilash. I'm most interested in developer tooling, CI/CD and observability — especially small tools that remove a lot of repeated work. Do checkout my <a href="/projects.html">Projects</a> section.`,
+			`👋 Hi there! I'm Abhilash. I'm most interested in developer tooling, CI/CD and observability — especially tools that make developers' lives easier and take the friction out of shipping software. Do checkout my <a href="/projects.html">Projects</a> section.`,
 
 			`I've worked at <del>Booking.com</del> and <del>Works Applications</del> before joining <strong>Meta</strong>, where I work on the Release Engineering team responsible for continuous releases of fb.com. I enjoy solving both product and infrastructure problems at scale, and contribute to Open-source projects in spare time, mainly to Observability communities. I care about continuous learning and growth.`,
 
