@@ -120,7 +120,7 @@ var Blocks = []Block{
 
 			`I work at <span class="past">Booking.com</span>, <span class="past">Works Applications</span>, Meta. Currently I work on the Release Engineering team responsible for continuous releases of fb.com. I enjoy solving both product and infrastructure problems at scale, and contribute to Open-source projects in spare time, mainly to Observability communities. I care about continuous learning and growth.`,
 
-			`Besides work, I follow Formula 1, football and listen to a ton of podcasts. I also enjoy travelling to new places. I'm an active runner and a 2-time marathoner, and part of <a href="https://www.meetup.com/run-hyderabad/" target="_blank">my meetup group</a>.`,
+			`Besides work, I follow Formula 1, football and listen to a ton of podcasts. I also enjoy travelling to new places. I'm an active runner and a 2-time marathoner. I host runs at <a href="https://www.meetup.com/run-hyderabad/" target="_blank">my meetup group</a>.`,
 
 			`I'm based in <span class="past">London</span>, <span class="past">Amsterdam</span>, <span class="past">London</span>, Bay Area.`,
 
