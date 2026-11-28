@@ -10,6 +10,8 @@
       font: 16px/1.5em 'Roboto Mono', 'Consolas', 'Andale Mono', 'Monaco', 'Courier New', Courier, monospace;
       padding: 1ch;
       margin: 0;
+      background: #f7f6f3;
+      color: #222;
       }
       main, footer, body > header {
       max-width: 64ch;
@@ -39,6 +41,18 @@
       .heading a {
       color: black;
       background-image: linear-gradient(to bottom,black 75%,black 75%);
+      }
+      .projects .page-title {
+      font-weight: 400;
+      }
+      .projects .page-title a {
+      color: blue;
+      background-image: none;
+      text-shadow: none;
+      }
+      body[data-page="about"] #content a {
+      background-image: none;
+      text-shadow: none;
       }
       .heading {
       margin: 0 0 2ch;
@@ -105,8 +119,8 @@
       }
 
       footer a {
-      color: lightgrey;
-      background-image: linear-gradient(to bottom,lightgrey 75%,lightgrey 75%);
+      color: #777;
+      background-image: linear-gradient(to bottom,#777 75%,#777 75%);
       }
       @media screen and (min-width:1367px) {
       body {
@@ -125,13 +139,6 @@
       color: #555;
       text-decoration: line-through;
       }
-      #content {
-      opacity: 0;
-      transition: opacity 1000ms ease;
-      }
-      #content.visible {
-      opacity: 1;
-      }
       footer {
       opacity: 0;
       transition: opacity 600ms ease;
@@ -140,11 +147,9 @@
       opacity: 1;
       }
       .cursor {
-      display: inline-block;
-      width: 1ch;
-      height: 1em;
-      background: currentColor;
-      vertical-align: -0.15em;
+      color: #000;
+      font-weight: 700;
+      padding-left: 2px;
       animation: blink 1s steps(1) infinite;
       }
       @keyframes blink {
